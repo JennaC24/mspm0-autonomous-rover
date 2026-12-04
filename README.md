@@ -98,7 +98,8 @@ All of the actual project logic — the gesture-based control and autonomous nav
   <img src="Images/gesture-based-hardware.png" alt="Gesture Based Hardware" width="500">
 </p>
 
-This build uses the RSLK's onboard breadboard for supporting circuitry, with the CMPS12 compass itself mounted separately on a hand-held breadboard (not pictured) that the user tilts to control the car. \
+This build uses the RSLK's onboard breadboard for supporting circuitry, with the CMPS12 compass itself mounted separately on a hand-held breadboard (not pictured) that the user tilts to control the car.
+
 #### Visible components:
 - **CMPS12 breakout board** — mounted on the RSLK breadboard, connected via I2C to relay compass power/ground to the hand-held unit
 - **Pull-up resistors** — on the SDA/SCL lines, visible on the breadboard
@@ -111,7 +112,8 @@ This build uses the RSLK's onboard breadboard for supporting circuitry, with the
   <img src="Images/autonomous-hardware.png" alt="Autonomous Hardware" width="500">
 </p>
 
-This build adds the SRF08 ultrasonic ranger (front-mounted) for obstacle detection, replacing the hand-held compass setup with the CMPS12 fixed directly onto the car for heading-based steering.\
+This build adds the SRF08 ultrasonic ranger (front-mounted) for obstacle detection, replacing the hand-held compass setup with the CMPS12 fixed directly onto the car for heading-based steering.
+
 #### Visible components:
 - **SRF08 ultrasonic ranger** — front-facing, silver dual-transducer module
 - **CMPS12 compass** — mounted directly on the RSLK chassis (green board, right side)
